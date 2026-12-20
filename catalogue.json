@@ -2,7 +2,7 @@
   "id": "quickNotes",
   "title": "QuickNotes",
   "oneLiner": "Quick note taking",
-  "demoUrl": "http",
+  "demoUrl": "http://kylemath.github.io/quickNotes/",
   "screenshot": "https://raw.githubusercontent.com/kylemath/quickNotes/main/screenshot.png",
   "kind": "project",
   "categories": [],
