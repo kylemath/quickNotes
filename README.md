@@ -1,5 +1,7 @@
 # Quick Notes
 
+🚀 **[Live Demo](https://kylemath.github.io/quickNotes)** 🚀
+
 A lightweight, dependency-free note-taking web app built with vanilla HTML, CSS, and JavaScript.
 
 ## Features
